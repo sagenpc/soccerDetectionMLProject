@@ -10,10 +10,10 @@ Detects **players, goalkeepers, referees and the ball** in broadcast soccer vide
 
 | Model | Person AP@50 (merged) | Ball AP@50 | Referee / GK AP@50 | FPS (T4) |
 | --- | --- | --- | --- | --- |
-| SoccerNet baseline @ 640 | | | not detected | |
-| SoccerNet baseline @ 1280 | | | not detected | |
-| Fine-tuned (ours) @ 640 | | | | |
-| Fine-tuned (ours) @ 1280 | | | | |
+| SoccerNet baseline @ 640 |0.704 |0.099 | not detected |44.8 |
+| SoccerNet baseline @ 1280 |0.719 |0.338 | not detected |11.2 |
+| Fine-tuned (ours) @ 640 |0.977 |0.377 |0.953/0.925 |43.8 |
+| Fine-tuned (ours) @ 1280 |0.979 |0.606 |0.922/0.932 |11.2 |
 
 All rows are scored with the same evaluator (`eval_utils.py`, COCO 101-point AP at IoU 0.5) on the same images. "Person" merges player, goalkeeper and referee so the baseline, which only knows the COCO `person` class, is compared like for like.
 
