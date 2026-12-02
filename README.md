@@ -19,7 +19,7 @@ All rows are scored with the same evaluator (`eval_utils.py`, COCO 101-point AP 
 
 ## What is compared
 
-| | SoccerNet baseline | Ours |
+| | SoccerNet baseline | Mine |
 | --- | --- | --- |
 | Weights | `yolo11m.pt` (COCO pretrained) | `yolo11m.pt` fine-tuned on soccer frames |
 | Classes | person, sports ball (COCO) | ball, goalkeeper, player, referee |
