@@ -1,0 +1,9 @@
+split,model,image_size,person_AP50,person_boxes,ball_AP50,ball_boxes,ms_per_image,fps
+test,SoccerNet baseline,640,0.704,298,0.099,11,25.6,39.1
+test,SoccerNet baseline,1280,0.719,298,0.338,11,79.5,12.6
+test,Fine-tuned (mine),640,0.977,298,0.377,11,20.8,48.2
+test,Fine-tuned (mine),1280,0.979,298,0.606,11,80.3,12.5
+valid,SoccerNet baseline,640,0.726,870,0.088,35,20.7,48.4
+valid,SoccerNet baseline,1280,0.757,870,0.233,35,80.3,12.5
+valid,Fine-tuned (mine),640,0.98,870,0.48,35,20.5,48.9
+valid,Fine-tuned (mine),1280,0.99,870,0.695,35,80.6,12.4

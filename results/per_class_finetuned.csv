@@ -1,0 +1,5 @@
+model,split,all_mAP50,ball_AP50,goalkeeper_AP50,player_AP50,referee_AP50
+Fine-tuned 640,test,0.811,0.386,0.925,0.978,0.953
+Fine-tuned 640,valid,0.83,0.431,0.968,0.98,0.941
+Fine-tuned 1280,test,0.856,0.593,0.932,0.978,0.922
+Fine-tuned 1280,valid,0.899,0.649,0.986,0.989,0.973

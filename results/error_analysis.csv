@@ -1,0 +1,5 @@
+model,object,too small,crowded/occluded,blurry,other,total_missed
+Fine-tuned (mine),ball,23,0,0,0,23
+Fine-tuned (mine),person,22,0,0,0,22
+SoccerNet baseline,ball,46,0,0,0,46
+SoccerNet baseline,person,542,0,0,1,543
